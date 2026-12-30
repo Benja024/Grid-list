@@ -1,0 +1,34 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "local.vista-cuadricula",
+	"name": "Vista Cuadricula",
+	"version": "v1.0.0",
+	"developer": "Local",
+	"description": "Muestra los niveles online y del editor en una cuadricula de iconos con zoom.",
+	"tags": ["interface", "online", "offline"],
+	"resources": {
+		"sprites": ["resources/*.png"]
+	},
+	"settings": {
+		"columns": {
+			"name": "Zoom (columnas)",
+			"description": "Cantidad de iconos por fila. Menos columnas significa iconos mas grandes.",
+			"type": "int",
+			"default": 5,
+			"min": 2,
+			"max": 10
+		},
+		"all-local": {
+			"name": "Mis niveles en una sola pagina",
+			"description": "En la vista de cuadricula, muestra todos tus niveles del editor juntos, sin paginas de 10.",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
